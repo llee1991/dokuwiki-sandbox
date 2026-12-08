@@ -1,0 +1,38 @@
+<a name="confighome__"></a>
+<h1><!--dw2pdf-heading:1:Q29uZmlndXJhdGlvbiBNYW5hZ2VtZW50--><a name="confighome__configuration_management">Configuration Management</a></h1>
+<div class="level1">
+
+<p>
+<a href="/doku.php?id=config:request_form" class="wikilink1" title="config:request_form" data-wiki-id="config:request_form" data-dw2pdf-target="config:request_form"> New Change Request</a>
+</p>
+<hr />
+
+</div>
+
+<h5><!--dw2pdf-heading:5:UmVxdWVzdHM=--><a name="confighome__requests">Requests</a></h5>
+<div class="level5">
+<div class="dt-wrapper" data-buttons='[ "copy", "csv", "print" ]'>
+
+
+</div><hr />
+
+</div>
+
+<h5><!--dw2pdf-heading:5:RG93bmxvYWQgQWxs--><a name="confighome__download_all">Download All</a></h5>
+<div class="level5">
+
+<p>
+<a href="/doku.php?id=config:home&amp;do=export_pdf&amp;book_title=Change+Requests" class="wikilink1" title="config:home" data-wiki-id="config:home" data-dw2pdf-target="config:home">Download Table as PDF</a>
+</p>
+<hr />
+
+</div>
+
+<h5><!--dw2pdf-heading:5:Tm90ZXM=--><a name="confighome__notes">Notes</a></h5>
+<div class="level5">
+
+<p>
+*   
+</p>
+
+</div>

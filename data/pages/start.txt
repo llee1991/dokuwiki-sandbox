@@ -1,0 +1,23 @@
+====== Default "START" ======
+
+==== Page structure is as follows ====
+
+
+<code>
+start
+
+sidebar
+
+config:home
+  └── config:form_template
+  └── config:request_form
+  └── config:export
+
+bldg:sites:coords
+  └── bldg:sites:coords
+  └── bldg:sites:table
+
+start:comments
+  └── ...
+
+</code>

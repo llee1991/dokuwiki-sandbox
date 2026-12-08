@@ -1,0 +1,19 @@
+Dobrý den,
+
+na stránku @PAGE@ ve wiki @TITLE@ byl přidán nový komentář.
+
+Datum:   @DATE@
+Jméno:   @NAME@
+URL:    @COMMENTURL@
+
+Komentář:
+--------------------------------------------------------
+@TEXT@
+--------------------------------------------------------
+
+Chcete-li se odhlásit z odběru, přihlaste se na dané stránce a poté klikněte na tento odkaz:
+@UNSUBSCRIBE@
+
+--
+Tento mail byl vygenerován DokuWiki na adrese
+@DOKUWIKIURL@

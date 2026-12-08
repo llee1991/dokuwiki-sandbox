@@ -1,0 +1,4 @@
+2026-12-01 06:51:30		require(syntax.php) is deprecated. It was called from require() in /var/www/dokuwiki/lib/plugins/date/syntax.php:18 Autoloading should be used instead!
+2026-12-01 06:51:34		require(syntax.php) is deprecated. It was called from require() in /var/www/dokuwiki/lib/plugins/date/syntax.php:18 Autoloading should be used instead!
+2026-12-01 06:51:40		require(syntax.php) is deprecated. It was called from require() in /var/www/dokuwiki/lib/plugins/date/syntax.php:18 Autoloading should be used instead!
+2026-12-01 12:08:20		require(syntax.php) is deprecated. It was called from require() in /var/www/dokuwiki/lib/plugins/date/syntax.php:18 Autoloading should be used instead!

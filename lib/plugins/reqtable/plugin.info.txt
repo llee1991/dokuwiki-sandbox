@@ -1,0 +1,7 @@
+base reqtable
+author you
+email you@example.com
+date 2026-11-30
+name Request Table
+desc Lists pages in a namespace as a table
+url #

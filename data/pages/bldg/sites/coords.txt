@@ -1,0 +1,3 @@
+====== Site Coordinates ======
+
+[[{}bldg:sites:table?do=export_pdf|//Print All Locations//]]   

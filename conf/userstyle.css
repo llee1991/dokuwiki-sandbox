@@ -1,0 +1,4 @@
+/* Hide dataentry blocks from page view */
+div.dataplugin_entry {
+    display: none;
+}

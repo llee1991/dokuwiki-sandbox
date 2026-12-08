@@ -1,0 +1,4 @@
+>//table for all sites coordinates, this is what will populate the PDF//
+
+^Site^Latitude^Longitude^
+|test|64|114|

@@ -1,0 +1,84 @@
+==== Change Request: CR_2026-11-30_13-16-35 ====
+
+**Date:** 2026-11-30\\
+**Time:** 13:16:35\\
+**Requester:** admin\\
+**Change Type:** New\\
+**Affected System:** affected\\
+**Site/Location:** site\\
+
+**Description:**\\
+desc   
+
+----
+
+==== Documentation Information ====
+
+**Files to be sent:** Hardware List\\
+**Sending information to:** admin\\
+**Filename:** list.csv\\
+**Manufacturer:** man\\
+**Model:** model\\
+**Part Number:** pn\\
+**Serial Number:** sn\\
+**Firmware or OS Version:** fw\\
+**PARC Tag:** parc\\
+
+----
+
+==== Status ====
+
+| **Status** | **By** | **Date** | **Time** |
+| Pending | -- | 2026-11-30 | 13:16:35 |
+<pagemod status_update>
+| @@Action@@ | @@User@@ | 2026-11-30 | 13:16:35 |
+</pagemod>   
+
+----
+
+==== Manager Actions ====
+
+<form>
+action pagemod config:requests:CR_2026-11-30_13-16-35 status_update
+hidden "Action" "=Reviewed"
+hidden "User" "=admin"
+hidden "Date" "=2026/11/30 13:17:41"
+hidden "Time" "=13:16:35"
+submit "Mark as Reviewed"
+</form>
+<form>
+action pagemod config:requests:CR_2026-11-30_13-16-35 status_update
+hidden "Action" "=Accepted"
+hidden "User" "=admin"
+hidden "Date" "=2026/11/30 13:17:41"
+hidden "Time" "=13:16:35"
+submit "Mark as Accepted"
+</form>
+<form>
+action pagemod config:requests:CR_2026-11-30_13-16-35 status_update
+hidden "Action" "=Completed"
+hidden "User" "=admin"
+hidden "Date" "=2026/11/30 13:17:41"
+hidden "Time" "=13:16:35"
+submit "Mark as Completed"
+</form>   
+
+---- dataentry ----
+Date : 2026-11-30
+Time : 13-16-35
+Requester : admin
+ChangeType : New
+AffectedSystem : affected
+SiteLocation : site
+Description : desc
+FilesToSend : Hardware List
+SendingTo : admin
+Filename : list.csv
+Manufacturer : man
+Model : model
+PartNumber : pn
+SerialNumber : sn
+FirmwareOS : fw
+PARCTag : parc
+Status_ : Pending
+----   

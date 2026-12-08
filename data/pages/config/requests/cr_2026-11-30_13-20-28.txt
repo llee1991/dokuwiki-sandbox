@@ -1,0 +1,90 @@
+==== Change Request: CR_2026-11-30_13-20-28 ====
+
+**Date:** 2026-11-30\\
+**Time:** 13:20:28\\
+**Requester:** admin\\
+**Change Type:** New\\
+**Affected System:** affeccted\\
+**Site/Location:** site\\
+
+**Description:**\\
+desc   
+
+----
+
+==== Documentation Information ====
+
+**Files to be sent:** Hardware List\\
+**Sending information to:** admin\\
+**Filename:** list\\
+**Manufacturer:** man\\
+**Model:** model\\
+**Part Number:** pn\\
+**Serial Number:** sn\\
+**Firmware or OS Version:** fw\\
+**PARC Tag:** parc\\
+
+----
+
+==== Status ====
+
+| **Status** | **By** | **Date** | **Time** |
+| Pending | -- | 2026-11-30 | 13:20:28 |
+
+| Reviewed | admin | 2026-11-30 | 13:20:28 |
+
+| Accepted | admin | 2026-11-30 | 13:20:28 |
+
+| Completed | admin | 2026-11-30 | 13:20:28 |
+<pagemod status_update>
+| @@Action@@ | @@User@@ | 2026-11-30 | 13:20:28 |
+</pagemod>   
+
+----
+
+==== Manager Actions ====
+
+<form>
+action pagemod config:requests:CR_2026-11-30_13-20-28 status_update
+hidden "Action" "=Reviewed"
+hidden "User" "=admin"
+hidden "Date" "=2026/11/30 13:21:00"
+hidden "Time" "=13:20:28"
+submit "Mark as Reviewed"
+</form>
+<form>
+action pagemod config:requests:CR_2026-11-30_13-20-28 status_update
+hidden "Action" "=Accepted"
+hidden "User" "=admin"
+hidden "Date" "=2026/11/30 13:21:00"
+hidden "Time" "=13:20:28"
+submit "Mark as Accepted"
+</form>
+<form>
+action pagemod config:requests:CR_2026-11-30_13-20-28 status_update
+hidden "Action" "=Completed"
+hidden "User" "=admin"
+hidden "Date" "=2026/11/30 13:21:00"
+hidden "Time" "=13:20:28"
+submit "Mark as Completed"
+</form>   
+
+---- dataentry ----
+Date : 2026-11-30
+Time : 13:20:28
+Requester : admin
+ChangeType : New
+AffectedSystem : affeccted
+SiteLocation : site
+Description : desc
+FilesToSend : Hardware List
+SendingTo : admin
+Filename : list
+Manufacturer : man
+Model : model
+PartNumber : pn
+SerialNumber : sn
+FirmwareOS : fw
+PARCTag : parc
+Status_ : Pending
+----   

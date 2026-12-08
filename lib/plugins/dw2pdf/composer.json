@@ -1,0 +1,24 @@
+{
+    "name": "splitbrain/dw2pdf",
+    "authors": [
+        {
+            "name": "Andreas Gohr",
+            "email": "andi@splitbrain.org"
+        }
+    ],
+    "config": {
+        "platform": {
+            "php": "8.2"
+        }
+    },
+    "require": {
+        "ext-dom": "*",
+        "ext-libxml": "*",
+        "mpdf/mpdf": "^8.3",
+        "mpdf/qrcode": "^1.2",
+        "psr/log": "^1.0"
+    },
+    "replace": {
+        "paragonie/random_compat": "*"
+    }
+}
